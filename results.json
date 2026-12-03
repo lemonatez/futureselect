@@ -1,12 +1,26 @@
 {
-  "generatedAt": "2026-12-01T15:21:40.712Z",
+  "generatedAt": "2026-12-03T15:59:51.828Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 495,
-  "totalFuture": 2,
+  "knownPages": 498,
+  "totalFuture": 5,
   "results": [
+    {
+      "id": 777,
+      "title": "BiTOMO จัดโปรลดราคาส่งท้ายปี!",
+      "url": "https://bookwalker.in.th/select/777/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/777/",
+      "campaignStartAt": "2026-12-03T17:00:00.000Z",
+      "campaignEndAt": "2026-12-10T16:59:59.000Z",
+      "startAt": "2026-12-02T17:00:00.000Z",
+      "endAt": "2026-12-10T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796286794111_Bitomo_Banner_1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796286794219_Bitomo_Banner_1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">มังงะจากสำนักพิมพ์ BiTOMO ที่ร่วมรายการจัดโปรลดทันที<br><br><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
+    },
     {
       "id": 772,
       "title": "ลด 60% มังงะ \"ได้สกิลทุกครั้งที่ถูกขับไล่ หลังจากผ่านมา 100 โลกก็ได้สกิลสุดโกงในรอบที่ 2\" จาก Luckpim",
@@ -31,9 +45,37 @@
       "startAt": "2026-11-23T17:00:00.000Z",
       "endAt": "2026-12-16T17:00:00.000Z",
       "categoryCsv": "other,manga,light_novel,art_book",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796278797856_Luckpim30per_Banner_1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796278797968_Luckpim30per_Banner_1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">จัดคูปองลดยกสำนักพิมพ์ กับ Luckpim🍀<br>ลดเลย 30% ไม่มีขั้นต่ำ</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 30% กรอกโค้ด LP30CB</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 20 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 778,
+      "title": "12.12 Double Day ครั้งสุดท้ายของปี ลดสูงสุด 37%",
+      "url": "https://bookwalker.in.th/select/778/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/778/",
+      "campaignStartAt": "2026-12-11T03:00:00.000Z",
+      "campaignEndAt": "2026-12-13T16:59:59.000Z",
+      "startAt": "2026-12-02T17:00:00.000Z",
+      "endAt": "2026-12-13T16:59:59.000Z",
+      "categoryCsv": "other,manga,light_novel,art_book",
       "imagePc": null,
       "imageSp": null,
-      "description": "<p style=\"margin-left: 0px;\">จัดคูปองลดยกสำนักพิมพ์ กับ Luckpim🍀<br>ลดเลย 30% ไม่มีขั้นต่ำ</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 30% กรอกโค้ด LP30CB</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 20 พฤศจิกายน 2569</em></strong></p>"
+      "description": "<p style=\"margin-left: 0px;\">ลดสูงสุด 37% กับโปร 12.12 ยิ่งซื้อ ยิ่งคุ้ม!</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 37% เมื่อมียอดขั้นต่ำ 1,212 บาท กรอกโค้ด BW377S</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 27% เมื่อมียอดขั้นต่ำ 121 บาท กรอกโค้ด BW27CC</p></li></ul><p style=\"margin-left: 0px;\"><strong>※ ไม่สามารถใช้ได้กับรายการอีบุ๊กออกใหม่ตั้งแต่วันที่ 11 พฤศจิกายน 2569</strong></p>"
+    },
+    {
+      "id": 779,
+      "title": "12.12 Double Day ครั้งสุดท้ายของปี ลดสูงสุด 37%",
+      "url": "https://bookwalker.in.th/select/779/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/779/",
+      "campaignStartAt": "2026-12-11T03:00:00.000Z",
+      "campaignEndAt": "2026-12-13T16:59:59.000Z",
+      "startAt": "2026-12-02T17:00:00.000Z",
+      "endAt": "2026-12-13T16:59:59.000Z",
+      "categoryCsv": "other,manga,light_novel,art_book",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">ลดสูงสุด 37% กับโปร 12.12 ยิ่งซื้อ ยิ่งคุ้ม!</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 37% เมื่อมียอดขั้นต่ำ 1,212 บาท กรอกโค้ด BW377S</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 27% เมื่อมียอดขั้นต่ำ 121 บาท กรอกโค้ด BW27CC</p></li></ul><p style=\"margin-left: 0px;\"><strong>※ ไม่สามารถใช้ได้กับรายการอีบุ๊กออกใหม่ตั้งแต่วันที่ 11 พฤศจิกายน 2569</strong></p>"
     }
   ]
 }
