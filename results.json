@@ -1,26 +1,12 @@
 {
-  "generatedAt": "2026-12-04T08:55:18.839Z",
+  "generatedAt": "2026-12-04T17:41:54.976Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
   "knownPages": 500,
-  "totalFuture": 4,
+  "totalFuture": 3,
   "results": [
-    {
-      "id": 781,
-      "title": "โค้งสุดท้ายกับนิยายจีนบงกชลด 50% ",
-      "url": "https://bookwalker.in.th/select/781/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/781/",
-      "campaignStartAt": "2026-12-04T17:00:00.000Z",
-      "campaignEndAt": "2026-12-23T16:59:59.000Z",
-      "startAt": "2026-12-03T17:00:00.000Z",
-      "endAt": "2026-12-23T16:59:59.000Z",
-      "categoryCsv": "other",
-      "imagePc": null,
-      "imageSp": null,
-      "description": "<p style=\"margin-left: 0px;\">ลดก่อนหมดสัญญา ! นิยายแปลจีนพีเรียดจาก Bongkoch Books ลด 50%</p><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
-    },
     {
       "id": 778,
       "title": "12.12 Double Day ครั้งสุดท้ายของปี ลดสูงสุด 37%",
@@ -59,9 +45,9 @@
       "startAt": "2026-12-03T17:00:00.000Z",
       "endAt": "2026-12-23T16:59:59.000Z",
       "categoryCsv": "manga",
-      "imagePc": null,
-      "imageSp": null,
-      "description": "<p style=\"margin-left: 0px;\"></p>"
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796376606965_BL_NewUse_Banner 1392x440 (6).png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796376607154_BL_NewUse_Banner 1290x900 (6).png",
+      "description": "<p style=\"margin-left: 0px;\">พี่บุ๊กคัดรวม BL เรื่องเด็ด ขนกันมาลด 60% สำหรับสมาชิกใหม่</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 60% ไม่มีขั้นต่ำ ลดสูงสุด 400 บาท กรอกโค้ด Y60NWPD</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
     }
   ]
 }
