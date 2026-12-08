@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T03:58:42.898Z",
+  "generatedAt": "2026-12-08T15:18:09.880Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 501,
-  "totalFuture": 4,
+  "knownPages": 503,
+  "totalFuture": 6,
   "results": [
     {
       "id": 782,
@@ -62,6 +62,34 @@
       "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796376606965_BL_NewUse_Banner 1392x440 (6).png",
       "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796376607154_BL_NewUse_Banner 1290x900 (6).png",
       "description": "<p style=\"margin-left: 0px;\">พี่บุ๊กคัดรวม BL เรื่องเด็ด ขนกันมาลด 60% สำหรับสมาชิกใหม่</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 60% ไม่มีขั้นต่ำ ลดสูงสุด 400 บาท กรอกโค้ด Y60NWPD</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
+    },
+    {
+      "id": 783,
+      "title": "Top 30 มังงะ BL ที่คุณควรลอง ทั้งลดทั้งคืนพอยต์",
+      "url": "https://bookwalker.in.th/select/783/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/783/",
+      "campaignStartAt": "2026-12-14T03:00:00.000Z",
+      "campaignEndAt": "2026-12-23T16:59:59.000Z",
+      "startAt": "2026-12-07T17:00:00.000Z",
+      "endAt": "2026-12-23T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796723935224_BL_Best Selling_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796723935340_BL_Best Selling_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">พี่บุ๊กมัดรวมมังงะ BL 30 เรื่องยอดนิยม ขนกันมาลดและคืนพอยต์</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 20% สำหรับอีบุ๊กที่ร่วมรายการ</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">รับพอยต์เพิ่มอีก 10 %</p></li></ul><p style=\"margin-left: 0px;\"><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 30 พฤศจิกายน 2569</em></strong><br><br><strong>ยิ่งซื้อยิ่งคุ้ม! พอยต์คืนใช้แทนเงินสดได้ รายละเอียดเพิ่มเติม </strong><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://bookwalker.in.th/info-point/\"><strong>คลิก</strong></a></p>"
+    },
+    {
+      "id": 784,
+      "title": "หนังสือจากปลายปากกาชาวไทย ลด 30%",
+      "url": "https://bookwalker.in.th/select/784/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/784/",
+      "campaignStartAt": "2026-12-14T03:00:00.000Z",
+      "campaignEndAt": "2027-01-01T16:59:59.000Z",
+      "startAt": "2026-12-07T17:00:00.000Z",
+      "endAt": "2027-01-01T16:59:59.000Z",
+      "categoryCsv": "other,light_novel",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">รวมหนังสือจากนักเขียนชาวไทย กรอกโค้ดลดทันที 30%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 30% ไม่มีขั้นต่ำ กรอกโค้ด TH307Z</p></li></ul><p style=\"margin-left: 0px;\"><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 7 ธันวาคม 2569</em></strong></p>"
     }
   ]
 }
