@@ -1,26 +1,12 @@
 {
-  "generatedAt": "2026-12-08T15:18:09.880Z",
+  "generatedAt": "2026-12-09T01:23:31.804Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
   "knownPages": 503,
-  "totalFuture": 6,
+  "totalFuture": 5,
   "results": [
-    {
-      "id": 782,
-      "title": "แจกฟรี 50 พอยต์ เพียงผูกบัญชี LINE กับบัญชี BOOK☆WALKER",
-      "url": "https://bookwalker.in.th/select/782/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/782/",
-      "campaignStartAt": "2026-12-08T17:00:00.000Z",
-      "campaignEndAt": null,
-      "startAt": "2026-12-07T17:00:00.000Z",
-      "endAt": null,
-      "categoryCsv": "other,manga,light_novel,art_book",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796701027201_Line_account link_Banner 1392x440 (1).jpg",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796701027310_Line_account link_Banner 1290x900 (1).jpg",
-      "description": "<p style=\"margin-left: 0px;\">รับ 50 พอยต์ฟรี เพียงผูกบัญชี LINE กับบัญชี BOOK☆WALKER ด้วยขั้นตอนง่ายๆ</p><ol><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เข้าสู่ระบบ BOOK☆WALKER</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">กด เข้ารวมแคมเปญ</p></li></ol>"
-    },
     {
       "id": 778,
       "title": "12.12 Double Day ครั้งสุดท้ายของปี ลดสูงสุด 37%",
