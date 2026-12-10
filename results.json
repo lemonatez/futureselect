@@ -1,26 +1,12 @@
 {
-  "generatedAt": "2026-12-09T13:13:49.962Z",
+  "generatedAt": "2026-12-10T04:24:53.589Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
   "knownPages": 508,
-  "totalFuture": 10,
+  "totalFuture": 9,
   "results": [
-    {
-      "id": 785,
-      "title": "โปรโมชันส่งท้ายปีจากเอฟจัง มังงะยกชุดลดสูงสุด 20%",
-      "url": "https://bookwalker.in.th/select/785/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/785/",
-      "campaignStartAt": "2026-12-10T03:00:00.000Z",
-      "campaignEndAt": "2026-12-22T16:59:59.000Z",
-      "startAt": "2026-12-08T17:00:00.000Z",
-      "endAt": "2026-12-22T16:59:59.000Z",
-      "categoryCsv": "manga",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796785077733_FPP_BuddleSet_Banner 1392x440 (1).png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796785077852_FPP_BuddleSet_Banner 1290x900 (1).png",
-      "description": "<p style=\"margin-left: 0px;\">End to Year, End to Title!<br>เอฟจังจัดมังงะอ่านรวดเดียวจบ ยกชุดลดเลย 20%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">มังงะ \"ยกชุด\" ลดทันที 20%</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">มังงะ \"เล่มเดี่ยว\" ลดทันที 15%</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
-    },
     {
       "id": 778,
       "title": "12.12 Double Day ครั้งสุดท้ายของปี ลดสูงสุด 37%",
