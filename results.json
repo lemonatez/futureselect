@@ -1,54 +1,12 @@
 {
-  "generatedAt": "2026-12-10T04:24:53.589Z",
+  "generatedAt": "2026-12-11T10:06:55.253Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 508,
+  "knownPages": 510,
   "totalFuture": 9,
   "results": [
-    {
-      "id": 778,
-      "title": "12.12 Double Day ครั้งสุดท้ายของปี ลดสูงสุด 37%",
-      "url": "https://bookwalker.in.th/select/778/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/778/",
-      "campaignStartAt": "2026-12-11T03:00:00.000Z",
-      "campaignEndAt": "2026-12-13T16:59:59.000Z",
-      "startAt": "2026-12-02T17:00:00.000Z",
-      "endAt": "2026-12-13T16:59:59.000Z",
-      "categoryCsv": "other,manga,light_novel,art_book",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796806757514_(1)_12.12_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796806757640_(1)_12.12_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">ลดสูงสุด 37% กับโปร 12.12 ยิ่งซื้อ ยิ่งคุ้ม!</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 37% เมื่อมียอดขั้นต่ำ 1,212 บาท กรอกโค้ด BW377S</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 27% เมื่อมียอดขั้นต่ำ 121 บาท กรอกโค้ด BW27CC</p></li></ul><p style=\"margin-left: 0px;\"><strong>※ ไม่สามารถใช้ได้กับรายการอีบุ๊กออกใหม่ตั้งแต่วันที่ 11 พฤศจิกายน 2569</strong></p>"
-    },
-    {
-      "id": 779,
-      "title": "12.12 Double Day ครั้งสุดท้ายของปี ลดสูงสุด 37%",
-      "url": "https://bookwalker.in.th/select/779/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/779/",
-      "campaignStartAt": "2026-12-11T03:00:00.000Z",
-      "campaignEndAt": "2026-12-13T16:59:59.000Z",
-      "startAt": "2026-12-02T17:00:00.000Z",
-      "endAt": "2026-12-13T16:59:59.000Z",
-      "categoryCsv": "other,manga,light_novel,art_book",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796806772250_(2)_12.12_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796806772382_(2)_12.12_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">ลดสูงสุด 37% กับโปร 12.12 ยิ่งซื้อ ยิ่งคุ้ม!</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 37% เมื่อมียอดขั้นต่ำ 1,212 บาท กรอกโค้ด BW377S</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 27% เมื่อมียอดขั้นต่ำ 121 บาท กรอกโค้ด BW27CC</p></li></ul><p style=\"margin-left: 0px;\"><strong>※ ไม่สามารถใช้ได้กับรายการอีบุ๊กออกใหม่ตั้งแต่วันที่ 11 พฤศจิกายน 2569</strong></p>"
-    },
-    {
-      "id": 780,
-      "title": "BL เรื่องเด็ดลดเลย 60% สำหรับสมาชิกใหม่",
-      "url": "https://bookwalker.in.th/select/780/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/780/",
-      "campaignStartAt": "2026-12-11T03:00:00.000Z",
-      "campaignEndAt": "2026-12-23T16:59:59.000Z",
-      "startAt": "2026-12-03T17:00:00.000Z",
-      "endAt": "2026-12-23T16:59:59.000Z",
-      "categoryCsv": "manga",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796376606965_BL_NewUse_Banner 1392x440 (6).png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796376607154_BL_NewUse_Banner 1290x900 (6).png",
-      "description": "<p style=\"margin-left: 0px;\">พี่บุ๊กคัดรวม BL เรื่องเด็ด ขนกันมาลด 60% สำหรับสมาชิกใหม่</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 60% ไม่มีขั้นต่ำ ลดสูงสุด 400 บาท กรอกโค้ด Y60NWPD</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
-    },
     {
       "id": 783,
       "title": "Top 30 มังงะ BL ที่คุณควรลอง ทั้งลดทั้งคืนพอยต์",
@@ -73,8 +31,8 @@
       "startAt": "2026-12-07T17:00:00.000Z",
       "endAt": "2027-01-01T16:59:59.000Z",
       "categoryCsv": "other,light_novel",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796964230048_Thai_eBook_Banner 1392x440 (1).png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796964230138_Thai_eBook_Banner 1290x900 (1).png",
       "description": "<p style=\"margin-left: 0px;\">รวมหนังสือจากนักเขียนชาวไทย กรอกโค้ดลดทันที 30%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 30% ไม่มีขั้นต่ำ กรอกโค้ด TH307Z</p></li></ul><p style=\"margin-left: 0px;\"><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 7 ธันวาคม 2569</em></strong></p>"
     },
     {
@@ -87,9 +45,23 @@
       "startAt": "2026-12-08T17:00:00.000Z",
       "endAt": "2026-12-21T16:59:59.000Z",
       "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796973416996_BLY_NewUse_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796973417111_BLY_NewUse_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">รวมมังงะ 5 เรื่องจาก BLY Publishing<br>ทั้งเรื่องเก่า เรื่องออกใหม่ ก็ลดกันถึง 60%<br>โปรนี้สำหรับสมาชิกใหม่เท่านั้น มาลองใช้ BOOK☆WALKER กันนะ !</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 60% ไม่มีขั้นต่ำ ลดสูงสุด 200 บาท กรอกโค้ด Y60NW2T</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
+    },
+    {
+      "id": 792,
+      "title": "เติมอาหารสมองกับ Amarin howto พร้อมโปรทั้งลดทั้งคืนพอยต์",
+      "url": "https://bookwalker.in.th/select/792/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/792/",
+      "campaignStartAt": "2026-12-14T03:00:00.000Z",
+      "campaignEndAt": "2026-12-23T16:59:59.000Z",
+      "startAt": "2026-12-10T17:00:00.000Z",
+      "endAt": "2026-12-23T16:59:59.000Z",
+      "categoryCsv": "other",
       "imagePc": null,
       "imageSp": null,
-      "description": "<p style=\"margin-left: 0px;\">รวมมังงะ 5 เรื่องจาก BLY Publishing<br>ทั้งเรื่องเก่า เรื่องออกใหม่ ก็ลดกันถึง 60%<br>โปรนี้สำหรับสมาชิกใหม่เท่านั้น มาลองใช้ BOOK☆WALKER กันนะ !</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 60% ไม่มีขั้นต่ำ กรอกโค้ด</p></li></ul>"
+      "description": "<p style=\"margin-left: 0px;\">New Year New Me รับปีใหม่กับสาระดี ๆ จาก Amarin howto<br>ซื้อวันนี้ ลดทันที 30%</p><p style=\"margin-left: 0px;\">พิเศษยิ่งกว่า หนังสือจากหมวด \"ไทยครีเอเตอร์\" คืนพอยต์อีก 10%</p><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 30 พฤศจิกายน 2569</em></strong></p>"
     },
     {
       "id": 786,
@@ -101,8 +73,8 @@
       "startAt": "2026-12-08T17:00:00.000Z",
       "endAt": "2026-12-31T16:59:59.000Z",
       "categoryCsv": "manga,light_novel",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796969494586_Winter_Ani_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796969494708_Winter_Ani_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">หน้าหนาวมาแล้ว นอนซุกผ้าห่มอ่านมังงะฤดูหนาวปี 2027 พร้อมส่วนลดสูงสุด 40% กัน</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 40% สำหรับอีบุ๊ก \"เล่ม 1\" กรอกโค้ด WT407P</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 20% สำหรับอีบุ๊ก \"เล่มต่อ\" กรอกโค้ด WT20GG</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
     },
     {
@@ -132,6 +104,34 @@
       "imagePc": null,
       "imageSp": null,
       "description": "<p style=\"margin-left: 0px;\">พี่บุ๊กคัดมังงะเคะแก่สุดแซ่บมัดรวมมาลด 35% <br>ลองชิมดูเดี๋ยวรู้เลย 😋</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% กรอกโค้ด Y35R5</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 790,
+      "title": "อีบุ๊กสุดสนุกจาก Phoenix NEXT ลดปัง 60%!",
+      "url": "https://bookwalker.in.th/select/790/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/790/",
+      "campaignStartAt": "2026-12-16T03:00:00.000Z",
+      "campaignEndAt": "2026-12-29T16:59:59.000Z",
+      "startAt": "2026-12-10T17:00:00.000Z",
+      "endAt": "2026-12-29T16:59:59.000Z",
+      "categoryCsv": "manga,light_novel,art_book",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">ลดหนักรับสิ้นปี 2026 กับอีบุ๊กจากเครือ Phoenix<br>สมาชิกใหม่ลดทันที 60% รวมเล่มออกใหม่ด้วยนะ</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 60% ไม่มีขั้นต่ำ สูงสุด 300 บาท กรอกโค้ด PN60NWV1</p></li></ul><p style=\"margin-left: 0px;\"><strong><em>※เฉพาะอีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Comix Next, Phoenix V-scroll และ Phoenix Yoko Yomi</em></strong><br></p>"
+    },
+    {
+      "id": 791,
+      "title": "ลด 35% มังงะธีมคู่รักแสนหวานน้ำตาลหยด",
+      "url": "https://bookwalker.in.th/select/791/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/791/",
+      "campaignStartAt": "2026-12-16T03:00:00.000Z",
+      "campaignEndAt": "2026-12-31T16:59:59.000Z",
+      "startAt": "2026-12-10T17:00:00.000Z",
+      "endAt": "2026-12-31T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">เติมน้ำตาลลงเส้นเลือดด้วยมังงะแนวโรแมนซ์ที่จะทำให้คุณฟิน!<br>พร้อมส่วนลด 35%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% ไม่มีขั้นต่ำ กรอกโค้ด SW35CK</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
     }
   ]
 }
