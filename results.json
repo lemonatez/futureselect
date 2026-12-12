@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:06:55.253Z",
+  "generatedAt": "2026-12-12T03:35:42.923Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
@@ -59,8 +59,8 @@
       "startAt": "2026-12-10T17:00:00.000Z",
       "endAt": "2026-12-23T16:59:59.000Z",
       "categoryCsv": "other",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796985296062_Amarin_HowTo_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796985296145_Amarin_HowTo_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">New Year New Me รับปีใหม่กับสาระดี ๆ จาก Amarin howto<br>ซื้อวันนี้ ลดทันที 30%</p><p style=\"margin-left: 0px;\">พิเศษยิ่งกว่า หนังสือจากหมวด \"ไทยครีเอเตอร์\" คืนพอยต์อีก 10%</p><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 30 พฤศจิกายน 2569</em></strong></p>"
     },
     {
