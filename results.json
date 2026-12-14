@@ -1,67 +1,25 @@
 {
-  "generatedAt": "2026-12-12T03:35:42.923Z",
+  "generatedAt": "2026-12-14T13:39:26.031Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 510,
-  "totalFuture": 9,
+  "knownPages": 516,
+  "totalFuture": 11,
   "results": [
     {
-      "id": 783,
-      "title": "Top 30 มังงะ BL ที่คุณควรลอง ทั้งลดทั้งคืนพอยต์",
-      "url": "https://bookwalker.in.th/select/783/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/783/",
-      "campaignStartAt": "2026-12-14T03:00:00.000Z",
-      "campaignEndAt": "2026-12-23T16:59:59.000Z",
-      "startAt": "2026-12-07T17:00:00.000Z",
-      "endAt": "2026-12-23T16:59:59.000Z",
-      "categoryCsv": "manga",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796723935224_BL_Best Selling_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796723935340_BL_Best Selling_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">พี่บุ๊กมัดรวมมังงะ BL 30 เรื่องยอดนิยม ขนกันมาลดและคืนพอยต์</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 20% สำหรับอีบุ๊กที่ร่วมรายการ</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">รับพอยต์เพิ่มอีก 10 %</p></li></ul><p style=\"margin-left: 0px;\"><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 30 พฤศจิกายน 2569</em></strong><br><br><strong>ยิ่งซื้อยิ่งคุ้ม! พอยต์คืนใช้แทนเงินสดได้ รายละเอียดเพิ่มเติม </strong><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://bookwalker.in.th/info-point/\"><strong>คลิก</strong></a></p>"
-    },
-    {
-      "id": 784,
-      "title": "หนังสือจากปลายปากกาชาวไทย ลด 30%",
-      "url": "https://bookwalker.in.th/select/784/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/784/",
-      "campaignStartAt": "2026-12-14T03:00:00.000Z",
-      "campaignEndAt": "2027-01-01T16:59:59.000Z",
-      "startAt": "2026-12-07T17:00:00.000Z",
-      "endAt": "2027-01-01T16:59:59.000Z",
-      "categoryCsv": "other,light_novel",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796964230048_Thai_eBook_Banner 1392x440 (1).png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796964230138_Thai_eBook_Banner 1290x900 (1).png",
-      "description": "<p style=\"margin-left: 0px;\">รวมหนังสือจากนักเขียนชาวไทย กรอกโค้ดลดทันที 30%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 30% ไม่มีขั้นต่ำ กรอกโค้ด TH307Z</p></li></ul><p style=\"margin-left: 0px;\"><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 7 ธันวาคม 2569</em></strong></p>"
-    },
-    {
-      "id": 787,
-      "title": "5 มังงะของดีย์จากพี่บลาย ลดเลย 60%!!",
-      "url": "https://bookwalker.in.th/select/787/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/787/",
-      "campaignStartAt": "2026-12-14T03:00:00.000Z",
-      "campaignEndAt": "2026-12-21T16:59:59.000Z",
-      "startAt": "2026-12-08T17:00:00.000Z",
-      "endAt": "2026-12-21T16:59:59.000Z",
-      "categoryCsv": "manga",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796973416996_BLY_NewUse_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796973417111_BLY_NewUse_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">รวมมังงะ 5 เรื่องจาก BLY Publishing<br>ทั้งเรื่องเก่า เรื่องออกใหม่ ก็ลดกันถึง 60%<br>โปรนี้สำหรับสมาชิกใหม่เท่านั้น มาลองใช้ BOOK☆WALKER กันนะ !</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 60% ไม่มีขั้นต่ำ ลดสูงสุด 200 บาท กรอกโค้ด Y60NW2T</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
-    },
-    {
-      "id": 792,
-      "title": "เติมอาหารสมองกับ Amarin howto พร้อมโปรทั้งลดทั้งคืนพอยต์",
-      "url": "https://bookwalker.in.th/select/792/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/792/",
-      "campaignStartAt": "2026-12-14T03:00:00.000Z",
-      "campaignEndAt": "2026-12-23T16:59:59.000Z",
-      "startAt": "2026-12-10T17:00:00.000Z",
-      "endAt": "2026-12-23T16:59:59.000Z",
-      "categoryCsv": "other",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796985296062_Amarin_HowTo_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1796985296145_Amarin_HowTo_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">New Year New Me รับปีใหม่กับสาระดี ๆ จาก Amarin howto<br>ซื้อวันนี้ ลดทันที 30%</p><p style=\"margin-left: 0px;\">พิเศษยิ่งกว่า หนังสือจากหมวด \"ไทยครีเอเตอร์\" คืนพอยต์อีก 10%</p><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 30 พฤศจิกายน 2569</em></strong></p>"
+      "id": 796,
+      "title": "อีบุ๊กจาก Phoenix เล่มใหม่ ลดสูงสุด 30%!",
+      "url": "https://bookwalker.in.th/select/796/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/796/",
+      "campaignStartAt": "2026-12-14T17:00:00.000Z",
+      "campaignEndAt": "2026-12-31T16:59:59.000Z",
+      "startAt": "2026-12-13T17:00:00.000Z",
+      "endAt": "2026-12-31T16:59:59.000Z",
+      "categoryCsv": "manga,light_novel",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797238964398_PhoenixMG_Banner_1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797238964521_PhoenixMG_Banner_1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">โปรโมชันสำหรับหนังสือออกใหม่จากสำนักพิมพ์ Phoenix NEXT และ Comix NEXT</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มที่ 1 ออกใหม่ ลดทันที 30%</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ (ภาคต่อที่ออกใหม่) ลดทันที 10%</p></li></ul><p style=\"margin-left: 0px;\"><br><strong><em>※เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
     },
     {
       "id": 786,
@@ -79,7 +37,7 @@
     },
     {
       "id": 788,
-      "title": "รวมมังงะสาวสวยที่คุณอยากจะเดทในวันคริสต์มาส ลด 30%",
+      "title": "รวมมังงะสาวสวยที่คุณอยากจะเดตในวันคริสต์มาส ลด 30%",
       "url": "https://bookwalker.in.th/select/788/",
       "apiUrl": "https://bookwalker.in.th/api/select-page/788/",
       "campaignStartAt": "2026-12-16T03:00:00.000Z",
@@ -87,9 +45,9 @@
       "startAt": "2026-12-08T17:00:00.000Z",
       "endAt": "2026-12-31T16:59:59.000Z",
       "categoryCsv": "manga,light_novel",
-      "imagePc": null,
-      "imageSp": null,
-      "description": "<p style=\"margin-left: 0px;\">คริสต์มาสใกล้เข้ามาแล้ว ! เดทกับสาวจากมังงะเรื่องไหนดีนะ ?<br>เลือกสาวที่คุณชอบ พร้อมส่วนลด 30% เลย !</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 30% เมื่อกรอกโค้ด DATE305B</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797229796896_Christmas_Date_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797229796983_Christmas_Date_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">คริสต์มาสใกล้เข้ามาแล้ว ! เดตกับสาวจากมังงะเรื่องไหนดีนะ ?<br>เลือกสาวที่คุณชอบ พร้อมส่วนลด 30% เลย !</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 30% เมื่อกรอกโค้ด DATE305B</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
     },
     {
       "id": 789,
@@ -101,8 +59,8 @@
       "startAt": "2026-12-08T17:00:00.000Z",
       "endAt": "2027-01-01T16:59:59.000Z",
       "categoryCsv": "manga",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797229853549_BL_Older_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797229853635_BL_Older_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">พี่บุ๊กคัดมังงะเคะแก่สุดแซ่บมัดรวมมาลด 35% <br>ลองชิมดูเดี๋ยวรู้เลย 😋</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% กรอกโค้ด Y35R5</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
     },
     {
@@ -132,6 +90,76 @@
       "imagePc": null,
       "imageSp": null,
       "description": "<p style=\"margin-left: 0px;\">เติมน้ำตาลลงเส้นเลือดด้วยมังงะแนวโรแมนซ์ที่จะทำให้คุณฟิน!<br>พร้อมส่วนลด 35%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% ไม่มีขั้นต่ำ กรอกโค้ด SW35CK</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 793,
+      "title": "มังงะ \"แม่มดกับทหารรับจ้าง\" ลดเลย 70%",
+      "url": "https://bookwalker.in.th/select/793/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/793/",
+      "campaignStartAt": "2026-12-16T03:00:00.000Z",
+      "campaignEndAt": "2026-12-31T16:59:59.000Z",
+      "startAt": "2026-12-13T17:00:00.000Z",
+      "endAt": "2026-12-31T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">\"แม่มดกับทหารรับจ้าง\" อนิเมะฉายเมษายนปี 2027 <br>อ่านก่อนใครแถมส่วนลดสมาชิกใหม่ 70% ทันที</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WM70NWZ8</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WM30HP</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 16 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 794,
+      "title": "ฉลองอนิเมะซีซั่น 2 Sakamoto Days ยกชุดลด 40% !!!",
+      "url": "https://bookwalker.in.th/select/794/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/794/",
+      "campaignStartAt": "2026-12-16T03:00:00.000Z",
+      "campaignEndAt": "2026-12-31T16:59:59.000Z",
+      "startAt": "2026-12-13T17:00:00.000Z",
+      "endAt": "2026-12-31T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797243856220_Sakamoto_Days Bundle_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797243856353_Sakamoto_Days Bundle_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะสุดฮิต \"Sakamoto Days\" ฉายซีซั่น 2 เดือนมกราคม 2027<br>อ่านมังงะก่อน รู้เรื่องก่อน พร้อมส่วนลด 40% สำหรับสมาชิกใหม่</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 40% เมื่อซื้ออีบุ๊ก \"ยกชุด\" กรอกโค้ด SK40PF</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊ก \"ยกชุด\" ที่ร่วมรายการ</em></strong><br><strong>※<em>ในชุดประกอบด้วย อีบุ๊ก Sakamoto Days เล่ม 9 - 14</em></strong></p>"
+    },
+    {
+      "id": 795,
+      "title": "ลด 40% กับ\"คาเฟ่นี้มีนางฟ้ามาเสิร์ฟ\" อ่านยกชุดรวดเดียวจบ",
+      "url": "https://bookwalker.in.th/select/795/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/795/",
+      "campaignStartAt": "2026-12-16T03:00:00.000Z",
+      "campaignEndAt": "2027-01-01T16:59:59.000Z",
+      "startAt": "2026-12-13T17:00:00.000Z",
+      "endAt": "2027-01-01T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797244535561_Megami_cafe_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797244535653_Megami_cafe_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">มังงะ \"คาเฟ่นี้มีนางฟ้ามาเสิร์ฟ\" ของอ.โคจิ เซโอะ ตีพิมพ์ถึงฉบับสุดท้ายแล้ว !<br>อ่านตั้งแต่ต้นจนจบไม่มีค้างคาพร้อมส่วนลดสุดคุ้มที่ BOOK☆WALKER เท่านั้น</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 40% เมื่อซื้ออีบุ๊ก \"ยกชุด\" กรอกโค้ด CAFE40ME</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊ก \"ยกชุด\" ที่ร่วมรายการ</em></strong><br><strong>※<em>ในชุดประกอบด้วย อีบุ๊ก คาเฟ่นี้มีนางฟ้ามาเสิร์ฟ เล่ม 1-22 (จบ)</em></strong></p>"
+    },
+    {
+      "id": 797,
+      "title": "พอยต์คืน 30% รับคริสต์มาส ยิ่งซื้อ ยิ่งได้",
+      "url": "https://bookwalker.in.th/select/797/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/797/",
+      "campaignStartAt": "2026-12-24T03:00:00.000Z",
+      "campaignEndAt": "2026-12-27T16:59:59.000Z",
+      "startAt": "2026-12-13T17:00:00.000Z",
+      "endAt": "2026-12-27T16:59:59.000Z",
+      "categoryCsv": "other,manga,light_novel,art_book",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">Merry Christmas! พี่บุ๊กมอบของขวัญด้วยโปรสุดปังส่งท้ายปี</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ซื้ออีบุ๊กเล่มใดก็ได้ รับพอยต์คืนทันที 30%</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">พิเศษยิ่งกว่า ซื้อครบ 1,500 บาท รับพอยต์เพิ่ม 150 พอยต์ หลังจบกิจกรรม</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>ยอดสะสมไม่นับรวมรายการอีบุ๊กออกใหม่ ตั้งแต่วันที่ ...</em><br>※<em>พอยต์คืนเพิ่ม 150 พอยต์ จะได้รับภายในวันที่ 8 มกราคม 2570 โดยจำกัด 1 ครั้งต่อบัญชี</em></strong><br><strong>※<em>โปรโมชันพอยต์คืน ไม่สามารถใช้ร่วมกับคูปองส่วนลด</em></strong></p>"
+    },
+    {
+      "id": 798,
+      "title": "พอยต์คืน 30% รับคริสต์มาส ยิ่งซื้อ ยิ่งได้",
+      "url": "https://bookwalker.in.th/select/798/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/798/",
+      "campaignStartAt": "2026-12-24T03:00:00.000Z",
+      "campaignEndAt": "2026-12-27T16:59:59.000Z",
+      "startAt": "2026-12-13T17:00:00.000Z",
+      "endAt": "2026-12-27T16:59:59.000Z",
+      "categoryCsv": "other,manga,light_novel,art_book",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">Merry Christmas! พี่บุ๊กมอบของขวัญด้วยโปรสุดปังส่งท้ายปี</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ซื้ออีบุ๊กเล่มใดก็ได้ รับพอยต์คืนทันที 30%</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">พิเศษยิ่งกว่า ซื้อครบ 1,500 บาท รับพอยต์เพิ่ม 150 พอยต์ หลังจบกิจกรรม</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>ยอดสะสมไม่นับรวมรายการอีบุ๊กออกใหม่ ตั้งแต่วันที่ ...</em><br>※<em>พอยต์คืนเพิ่ม 150 พอยต์ จะได้รับภายในวันที่ 8 มกราคม 2570 โดยจำกัด 1 ครั้งต่อบัญชี</em></strong><br><strong>※<em>โปรโมชันพอยต์คืน ไม่สามารถใช้ร่วมกับคูปองส่วนลด</em></strong></p>"
     }
   ]
 }
