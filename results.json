@@ -1,26 +1,12 @@
 {
-  "generatedAt": "2026-12-14T13:39:26.031Z",
+  "generatedAt": "2026-12-15T11:09:02.195Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
   "knownPages": 516,
-  "totalFuture": 11,
+  "totalFuture": 10,
   "results": [
-    {
-      "id": 796,
-      "title": "อีบุ๊กจาก Phoenix เล่มใหม่ ลดสูงสุด 30%!",
-      "url": "https://bookwalker.in.th/select/796/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/796/",
-      "campaignStartAt": "2026-12-14T17:00:00.000Z",
-      "campaignEndAt": "2026-12-31T16:59:59.000Z",
-      "startAt": "2026-12-13T17:00:00.000Z",
-      "endAt": "2026-12-31T16:59:59.000Z",
-      "categoryCsv": "manga,light_novel",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797238964398_PhoenixMG_Banner_1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797238964521_PhoenixMG_Banner_1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">โปรโมชันสำหรับหนังสือออกใหม่จากสำนักพิมพ์ Phoenix NEXT และ Comix NEXT</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มที่ 1 ออกใหม่ ลดทันที 30%</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ (ภาคต่อที่ออกใหม่) ลดทันที 10%</p></li></ul><p style=\"margin-left: 0px;\"><br><strong><em>※เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong></p>"
-    },
     {
       "id": 786,
       "title": "ลดสูงสุด 40% กับอนิเมะฤดูหนาว 2027",
@@ -73,8 +59,8 @@
       "startAt": "2026-12-10T17:00:00.000Z",
       "endAt": "2026-12-29T16:59:59.000Z",
       "categoryCsv": "manga,light_novel,art_book",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797326729427_Phoenix_NewUse_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797326729535_Phoenix_NewUse_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">ลดหนักรับสิ้นปี 2026 กับอีบุ๊กจากเครือ Phoenix<br>สมาชิกใหม่ลดทันที 60% รวมเล่มออกใหม่ด้วยนะ</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 60% ไม่มีขั้นต่ำ สูงสุด 300 บาท กรอกโค้ด PN60NWV1</p></li></ul><p style=\"margin-left: 0px;\"><strong><em>※เฉพาะอีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Comix Next, Phoenix V-scroll และ Phoenix Yoko Yomi</em></strong><br></p>"
     },
     {
@@ -117,7 +103,7 @@
       "categoryCsv": "manga",
       "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797243856220_Sakamoto_Days Bundle_Banner 1392x440.png",
       "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797243856353_Sakamoto_Days Bundle_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">อนิเมะสุดฮิต \"Sakamoto Days\" ฉายซีซั่น 2 เดือนมกราคม 2027<br>อ่านมังงะก่อน รู้เรื่องก่อน พร้อมส่วนลด 40% สำหรับสมาชิกใหม่</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 40% เมื่อซื้ออีบุ๊ก \"ยกชุด\" กรอกโค้ด SK40PF</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊ก \"ยกชุด\" ที่ร่วมรายการ</em></strong><br><strong>※<em>ในชุดประกอบด้วย อีบุ๊ก Sakamoto Days เล่ม 9 - 14</em></strong></p>"
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะสุดฮิต \"Sakamoto Days\" ฉายซีซั่น 2 เดือนมกราคม 2027<br>อ่านมังงะก่อน รู้เรื่องก่อน พร้อมส่วนลด 40%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 40% เมื่อซื้ออีบุ๊ก \"ยกชุด\" กรอกโค้ด SK40PF</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊ก \"ยกชุด\" ที่ร่วมรายการ</em></strong><br><strong>※<em>ในชุดประกอบด้วย อีบุ๊ก Sakamoto Days เล่ม 9 - 14</em></strong></p>"
     },
     {
       "id": 795,
