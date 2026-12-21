@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T07:41:12.051Z",
+  "generatedAt": "2026-12-21T17:32:11.572Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 524,
-  "totalFuture": 9,
+  "knownPages": 525,
+  "totalFuture": 10,
   "results": [
     {
       "id": 797,
@@ -132,6 +132,20 @@
       "imagePc": null,
       "imageSp": null,
       "description": "<p style=\"margin-left: 0px;\">ปีใหม่ กองดองใหม่ !! <br>กับมังงะออกใหม่ช่วงปี 2026 รับพอยต์คืนสูงสุด 50%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 50% สำหรับอีบุ๊ก \"เล่ม 1\"</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 20% สำหรับอีบุ๊ก \"เล่มต่อ\"</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
+    },
+    {
+      "id": 807,
+      "title": "อีบุ๊กธีมโรงเรียนไทย ลด 35%",
+      "url": "https://bookwalker.in.th/select/807/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/807/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-01-14T16:59:59.000Z",
+      "startAt": "2026-12-20T17:00:00.000Z",
+      "endAt": "2027-01-14T16:59:59.000Z",
+      "categoryCsv": "other,manga,light_novel",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">รวมหนังสือธีมโรงเรียนไทยจากปลายปากกานักเขียนชาวไทย</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% กรอกโค้ด SCH355P</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
     }
   ]
 }
