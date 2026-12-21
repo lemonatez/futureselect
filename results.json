@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T11:56:39.120Z",
+  "generatedAt": "2026-12-21T07:41:12.051Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 520,
-  "totalFuture": 6,
+  "knownPages": 524,
+  "totalFuture": 9,
   "results": [
     {
       "id": 797,
@@ -90,6 +90,48 @@
       "imagePc": null,
       "imageSp": null,
       "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 804,
+      "title": "อนิเมะฤดูหนาว 2027 รับส่วนลดสูงสุด 40%",
+      "url": "https://bookwalker.in.th/select/804/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/804/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-01-15T16:59:59.000Z",
+      "startAt": "2026-12-20T17:00:00.000Z",
+      "endAt": "2027-01-15T16:59:59.000Z",
+      "categoryCsv": "manga,light_novel",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">หนาวแล้ว หนาวต่อ อนิเมะฤดูหนาวปี 2027 แจกส่วนลดสูงสุด 40%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 40% สำหรับอีบุ๊ก \"เล่ม 1\" กรอกโค้ด WT40GX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ส่วนลด 20% สำหรับอีบุ๊ก \"เล่มต่อ\" กรอกโค้ด WT20UE</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
+    },
+    {
+      "id": 805,
+      "title": "ลด 35% มังงะรักสุดหวานของเจ้าหญิงเจ้าชาย",
+      "url": "https://bookwalker.in.th/select/805/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/805/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-01-10T16:59:59.000Z",
+      "startAt": "2026-12-20T17:00:00.000Z",
+      "endAt": "2027-01-10T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">รวมมังงะรักในวัง โชโจสุดหวานฉ่ำ กรอกโค้ดลด 35%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% กรอกโค้ด RY35WX</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
+    },
+    {
+      "id": 806,
+      "title": "คืนพอยต์ 50% ฉลองปีใหม่กับมังงะสุดฮิต",
+      "url": "https://bookwalker.in.th/select/806/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/806/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-01-10T16:59:59.000Z",
+      "startAt": "2026-12-20T17:00:00.000Z",
+      "endAt": "2027-01-10T16:59:59.000Z",
+      "categoryCsv": "manga,light_novel",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">ปีใหม่ กองดองใหม่ !! <br>กับมังงะออกใหม่ช่วงปี 2026 รับพอยต์คืนสูงสุด 50%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 50% สำหรับอีบุ๊ก \"เล่ม 1\"</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 20% สำหรับอีบุ๊ก \"เล่มต่อ\"</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
     }
   ]
 }
