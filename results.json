@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T06:31:42.752Z",
+  "generatedAt": "2026-12-22T14:47:00.964Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 525,
-  "totalFuture": 10,
+  "knownPages": 531,
+  "totalFuture": 16,
   "results": [
     {
       "id": 797,
@@ -45,8 +45,8 @@
       "startAt": "2026-12-17T17:00:00.000Z",
       "endAt": "2027-01-08T16:59:59.000Z",
       "categoryCsv": "manga",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797921462877_Cold_Men Shojo_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797921462978_Cold_Men Shojo_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">รวมมังงะโชโจพระเอกสุดเย็นชา<br>แม้หน้าจะนิ่ง แต่รักจริงนะ ! ลดเลย 30% <br>ไม่ต้องกรอกโค้ด</p><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 28 พฤศจิกายน 2569</em></strong></p>"
     },
     {
@@ -87,8 +87,8 @@
       "startAt": "2026-12-17T17:00:00.000Z",
       "endAt": "2027-02-28T16:59:59.000Z",
       "categoryCsv": "manga",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797920523052_Cold_Men Shojo_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797920523156_Cold_Men Shojo_Banner 1290x900.png",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797925608505_Winter_NewUse_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797925608596_Winter_NewUse_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
     },
     {
@@ -115,8 +115,8 @@
       "startAt": "2026-12-20T17:00:00.000Z",
       "endAt": "2027-01-10T16:59:59.000Z",
       "categoryCsv": "manga",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797931564175_Royal_Romance_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797931564313_Royal_Romance_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">รวมมังงะรักในวัง โชโจสุดหวานฉ่ำ กรอกโค้ดลด 35%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% กรอกโค้ด RY35WX</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
     },
     {
@@ -129,8 +129,8 @@
       "startAt": "2026-12-20T17:00:00.000Z",
       "endAt": "2027-01-10T16:59:59.000Z",
       "categoryCsv": "manga,light_novel",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935526341_NewYear_ReadList_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935526486_NewYear_ReadList_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">ปีใหม่ กองดองใหม่ !! <br>กับมังงะออกใหม่ช่วงปี 2026 รับพอยต์คืนสูงสุด 50%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 50% สำหรับอีบุ๊ก \"เล่ม 1\"</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 20% สำหรับอีบุ๊ก \"เล่มต่อ\"</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
     },
     {
@@ -146,6 +146,90 @@
       "imagePc": null,
       "imageSp": null,
       "description": "<p style=\"margin-left: 0px;\">รวมหนังสือธีมโรงเรียนไทยจากปลายปากกานักเขียนชาวไทย</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% กรอกโค้ด SCH355P</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
+    },
+    {
+      "id": 808,
+      "title": "สมาชิกใหม่ลดสูงสุด 70% \"Sakamoto Days\"",
+      "url": "https://bookwalker.in.th/select/808/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/808/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-02-28T16:59:59.000Z",
+      "startAt": "2026-12-21T17:00:00.000Z",
+      "endAt": "2027-02-28T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935883374_Sakamoto_Vol.13_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935883561_Sakamoto_Vol.13_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 809,
+      "title": "สมาชิกใหม่ลดสูงสุด 70% \"นักร่ายบัฟสารพัดกิจเกิดพลิกกลายเป็นเทพ\"",
+      "url": "https://bookwalker.in.th/select/809/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/809/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-02-28T16:59:59.000Z",
+      "startAt": "2026-12-21T17:00:00.000Z",
+      "endAt": "2027-02-28T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935899343_Zatsuyou_Fuyo_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935899526_Zatsuyou_Fuyo_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 810,
+      "title": "สมาชิกใหม่ลดสูงสุด 70% \"เมอร์เซเดส พันธะแห่งจันทราฯ\"",
+      "url": "https://bookwalker.in.th/select/810/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/810/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-02-28T16:59:59.000Z",
+      "startAt": "2026-12-21T17:00:00.000Z",
+      "endAt": "2027-02-28T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935958300_Mercedes_Banner_1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935958460_Mercedes_Banner_1290x900_1.png",
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 811,
+      "title": "สมาชิกใหม่ลดสูงสุด 70% \"ปากกา กุญแจมือ และการแต่งงานของเรา\"",
+      "url": "https://bookwalker.in.th/select/811/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/811/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-02-28T16:59:59.000Z",
+      "startAt": "2026-12-21T17:00:00.000Z",
+      "endAt": "2027-02-28T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935985169_Pen_to Wappa_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935985298_Pen_to Wappa_Banner 1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 812,
+      "title": "สมาชิกใหม่ลดสูงสุด 70% \"หนึ่งบุปผาเคียงคู่ผู้ผนึกมาร\"",
+      "url": "https://bookwalker.in.th/select/812/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/812/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-02-28T16:59:59.000Z",
+      "startAt": "2026-12-22T03:00:00.000Z",
+      "endAt": "2027-02-28T16:59:59.000Z",
+      "categoryCsv": "manga,light_novel",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935835990_Kekaishi_Banner_1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935836172_Kekaishi_Banner_1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 813,
+      "title": "สมาชิกใหม่ลดสูงสุด 70% \"คนที่เธอปิ๊งความจริงไม่ใช่ผู้ชาย\"",
+      "url": "https://bookwalker.in.th/select/813/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/813/",
+      "campaignStartAt": "2027-01-01T03:00:00.000Z",
+      "campaignEndAt": "2027-02-28T16:59:59.000Z",
+      "startAt": "2026-12-21T17:00:00.000Z",
+      "endAt": "2027-02-28T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797936107372_Kininatteru_Banner_1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797936107461_Kininatteru_Banner_1290x900.png",
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
     }
   ]
 }
