@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T14:47:00.964Z",
+  "generatedAt": "2026-12-23T07:00:43.575Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
-  "knownPages": 531,
-  "totalFuture": 16,
+  "knownPages": 533,
+  "totalFuture": 18,
   "results": [
     {
       "id": 797,
@@ -89,7 +89,7 @@
       "categoryCsv": "manga",
       "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797925608505_Winter_NewUse_Banner 1392x440.png",
       "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797925608596_Winter_NewUse_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+      "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
     },
     {
       "id": 804,
@@ -143,8 +143,8 @@
       "startAt": "2026-12-20T17:00:00.000Z",
       "endAt": "2027-01-14T16:59:59.000Z",
       "categoryCsv": "other,manga,light_novel",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797998653268_Thai_School_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797998653382_Thai_School_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">รวมหนังสือธีมโรงเรียนไทยจากปลายปากกานักเขียนชาวไทย</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ลด 35% กรอกโค้ด SCH355P</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
     },
     {
@@ -230,6 +230,34 @@
       "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797936107372_Kininatteru_Banner_1392x440.png",
       "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797936107461_Kininatteru_Banner_1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">อนิเมะฤดูหนาวปี 2027 กำลังเดินทางมาถึง!!<br>โปรโมชันสมาชิกใหม่ BOOK☆WALKER ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% กรอกโค้ด WT70NWJX</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% กรอกโค้ด WT30NWG7</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ ได้แก่ อีบุ๊กจากสำนักพิมพ์ Phoenix NEXT, Luckpim, Bongkoch, Vibulkij, TamaStudio</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 1 พฤศจิกายน 2569</em></strong></p>"
+    },
+    {
+      "id": 814,
+      "title": "บงกชลด 70%",
+      "url": "https://bookwalker.in.th/select/814/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/814/",
+      "campaignStartAt": "2027-01-04T03:00:00.000Z",
+      "campaignEndAt": "2027-01-13T16:59:59.000Z",
+      "startAt": "2026-12-22T17:00:00.000Z",
+      "endAt": "2027-01-13T16:59:59.000Z",
+      "categoryCsv": "manga",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\"></p>"
+    },
+    {
+      "id": 815,
+      "title": "คืนพอยต์สูงสุด 40% กับไลท์โนเวล",
+      "url": "https://bookwalker.in.th/select/815/",
+      "apiUrl": "https://bookwalker.in.th/api/select-page/815/",
+      "campaignStartAt": "2027-01-05T03:00:00.000Z",
+      "campaignEndAt": "2027-01-14T16:59:59.000Z",
+      "startAt": "2026-12-22T17:00:00.000Z",
+      "endAt": "2027-01-14T16:59:59.000Z",
+      "categoryCsv": "other,light_novel",
+      "imagePc": null,
+      "imageSp": null,
+      "description": "<p style=\"margin-left: 0px;\">สายอ่านเรื่องยาวต้องจัด กับโปรไลท์โนเวลสุดสนุกที่จะทำให้คุณใจเต้น ☆</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 40% สำหรับอีบุ๊ก \"เล่ม 1\"</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 30% สำหรับอีบุ๊ก \"เล่มต่อ\"</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 6 ธันวาคม 2569</em></strong></p><p style=\"margin-left: 0px;\"></p>"
     }
   ]
 }
