@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:00:43.575Z",
+  "generatedAt": "2026-12-23T15:02:09.008Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
@@ -129,9 +129,9 @@
       "startAt": "2026-12-20T17:00:00.000Z",
       "endAt": "2027-01-10T16:59:59.000Z",
       "categoryCsv": "manga,light_novel",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935526341_NewYear_ReadList_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797935526486_NewYear_ReadList_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">ปีใหม่ กองดองใหม่ !! <br>กับมังงะออกใหม่ช่วงปี 2026 รับพอยต์คืนสูงสุด 50%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 50% สำหรับอีบุ๊ก \"เล่ม 1\"</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 20% สำหรับอีบุ๊ก \"เล่มต่อ\"</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1798015569373_NewYear_ReadList_Banner 1392x440 (1).png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1798015569507_NewYear_ReadList_Banner 1290x900 (1).png",
+      "description": "<p style=\"margin-left: 0px;\">ปีใหม่ กองดองใหม่ !! <br>กับมังงะออกใหม่ช่วงปี 2026 รับพอยต์คืนสูงสุด 50%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 50% สำหรับอีบุ๊ก \"เล่ม 1\"</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 30% สำหรับอีบุ๊ก \"เล่มต่อ\"</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 2 ธันวาคม 2569</em></strong></p>"
     },
     {
       "id": 807,
