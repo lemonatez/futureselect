@@ -1,40 +1,12 @@
 {
-  "generatedAt": "2026-12-23T15:02:09.008Z",
+  "generatedAt": "2026-12-24T07:41:10.393Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
   },
   "knownPages": 533,
-  "totalFuture": 18,
+  "totalFuture": 16,
   "results": [
-    {
-      "id": 797,
-      "title": "พอยต์คืน 30% รับคริสต์มาส ยิ่งซื้อ ยิ่งได้",
-      "url": "https://bookwalker.in.th/select/797/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/797/",
-      "campaignStartAt": "2026-12-24T03:00:00.000Z",
-      "campaignEndAt": "2026-12-27T16:59:59.000Z",
-      "startAt": "2026-12-13T17:00:00.000Z",
-      "endAt": "2026-12-27T16:59:59.000Z",
-      "categoryCsv": "other,manga,light_novel,art_book",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797907801109_(3)_Christmas_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797907801246_(3)_Christmas_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">Merry Christmas! พี่บุ๊กมอบของขวัญด้วยโปรสุดปังส่งท้ายปี</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ซื้ออีบุ๊กเล่มใดก็ได้ รับพอยต์คืนทันที 30%</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">พิเศษยิ่งกว่า ซื้อครบ 1,500 บาท รับพอยต์เพิ่ม 150 พอยต์ หลังจบกิจกรรม</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>ยอดสะสมไม่นับรวมรายการอีบุ๊กออกใหม่ ตั้งแต่วันที่ 24 พฤศจิกายน 2569</em><br>※<em>พอยต์คืนเพิ่ม 150 พอยต์ จะได้รับภายในวันที่ 8 มกราคม 2570 โดยจำกัด 1 ครั้งต่อบัญชี</em></strong><br><strong>※<em>โปรโมชันพอยต์คืน ไม่สามารถใช้ร่วมกับคูปองส่วนลด</em></strong></p>"
-    },
-    {
-      "id": 798,
-      "title": "พอยต์คืน 30% รับคริสต์มาส ยิ่งซื้อ ยิ่งได้",
-      "url": "https://bookwalker.in.th/select/798/",
-      "apiUrl": "https://bookwalker.in.th/api/select-page/798/",
-      "campaignStartAt": "2026-12-24T03:00:00.000Z",
-      "campaignEndAt": "2026-12-27T16:59:59.000Z",
-      "startAt": "2026-12-13T17:00:00.000Z",
-      "endAt": "2026-12-27T16:59:59.000Z",
-      "categoryCsv": "other,manga,light_novel,art_book",
-      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797907974730_(5)_Christmas_Banner 1392x440.png",
-      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1797907974854_(5)_Christmas_Banner 1290x900.png",
-      "description": "<p style=\"margin-left: 0px;\">Merry Christmas! พี่บุ๊กมอบของขวัญด้วยโปรสุดปังส่งท้ายปี</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">ซื้ออีบุ๊กเล่มใดก็ได้ รับพอยต์คืนทันที 30%</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">พิเศษยิ่งกว่า ซื้อครบ 1,500 บาท รับพอยต์เพิ่ม 150 พอยต์ หลังจบกิจกรรม</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>ยอดสะสมไม่นับรวมรายการอีบุ๊กออกใหม่ ตั้งแต่วันที่ 24 พฤศจิกายน 2569</em><br>※<em>พอยต์คืนเพิ่ม 150 พอยต์ จะได้รับภายในวันที่ 8 มกราคม 2570 โดยจำกัด 1 ครั้งต่อบัญชี</em></strong><br><strong>※<em>โปรโมชันพอยต์คืน ไม่สามารถใช้ร่วมกับคูปองส่วนลด</em></strong></p>"
-    },
     {
       "id": 802,
       "title": "มังงะหนุ่มชาเย็นที่เย็นชา ลดเลย 30%",
@@ -233,7 +205,7 @@
     },
     {
       "id": 814,
-      "title": "บงกชลด 70%",
+      "title": "ลดสูงสุด 70% ยกสำนักพิมพ์บงกช !!!",
       "url": "https://bookwalker.in.th/select/814/",
       "apiUrl": "https://bookwalker.in.th/api/select-page/814/",
       "campaignStartAt": "2027-01-04T03:00:00.000Z",
@@ -241,9 +213,9 @@
       "startAt": "2026-12-22T17:00:00.000Z",
       "endAt": "2027-01-13T16:59:59.000Z",
       "categoryCsv": "manga",
-      "imagePc": null,
-      "imageSp": null,
-      "description": "<p style=\"margin-left: 0px;\"></p>"
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1798083949699_Bongkoch_NewUse_Banner 1392x440 (2).png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1798083949897_Bongkoch_NewUse_Banner 1290x900 (2).png",
+      "description": "<p style=\"margin-left: 0px;\">สมาชิกใหม่ซื้ออีบุ๊กในเครือสำนักพิมพ์บงกช ลดสูงสุด 70%</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่ม 1 ลดทันที 70% ลดสูงสุด 300 บาท กรอกโค้ด BK70NW8E</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">เล่มต่อ ลดทันที 30% ขั้นต่ำ 200 บาท กรอกโค้ด BK30NW6N</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 21 ธันวาคม 2569</em></strong></p>"
     },
     {
       "id": 815,
