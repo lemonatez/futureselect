@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:41:10.393Z",
+  "generatedAt": "2026-12-24T15:23:37.099Z",
   "scannedRange": {
     "min": 280,
     "max": 1000
@@ -227,8 +227,8 @@
       "startAt": "2026-12-22T17:00:00.000Z",
       "endAt": "2027-01-14T16:59:59.000Z",
       "categoryCsv": "other,light_novel",
-      "imagePc": null,
-      "imageSp": null,
+      "imagePc": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1798098560023_Light_Novel_Banner 1392x440.png",
+      "imageSp": "https://bwth-bucket.s3.ap-northeast-1.amazonaws.com/select-page/1798098560158_Light_Novel_Banner 1290x900.png",
       "description": "<p style=\"margin-left: 0px;\">สายอ่านเรื่องยาวต้องจัด กับโปรไลท์โนเวลสุดสนุกที่จะทำให้คุณใจเต้น ☆</p><ul><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 40% สำหรับอีบุ๊ก \"เล่ม 1\"</p></li><li style=\"margin-left: 0px;\"><p style=\"margin-left: 0px;\">คืนพอยต์ 30% สำหรับอีบุ๊ก \"เล่มต่อ\"</p></li></ul><p style=\"margin-left: 0px;\"><strong>※<em>เฉพาะอีบุ๊กที่ร่วมรายการ</em></strong><br><strong><em>※ไม่สามารถใช้ได้กับรายการอีบุ๊กที่ออกใหม่ ตั้งแต่วันที่ 6 ธันวาคม 2569</em></strong></p><p style=\"margin-left: 0px;\"></p>"
     }
   ]
